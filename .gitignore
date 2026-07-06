@@ -1,0 +1,4 @@
+node_modules
+
+# Config with secret keys
+config.json
