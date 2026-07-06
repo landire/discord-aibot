@@ -1,0 +1,1 @@
+A simple discord bot with integrated AI created by landire.
